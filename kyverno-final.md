@@ -794,7 +794,7 @@ block-external-images:
 # **Snapshots**
 
 
-### **Cosign Key Generation**
+### **Cosign Key validation**
 
 ![cosign-verification](cosign-verification.png)
 
